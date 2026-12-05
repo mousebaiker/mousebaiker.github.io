@@ -16,6 +16,9 @@ highlights:
     icon: fa-bookmark
     text: Technical Papers Trailer Highlight
 links:
+  - href: https://visualcomputing.ist.ac.at/publications/2026/DeformableTextures/
+    icon: fa-university
+    text: Project page (ISTA)
   - href: https://research-explorer.ista.ac.at/download/21923/21927/tog454-article154-main-1.pdf
     icon: fa-file-alt
     text: Paper (PDF, 84 MB)
